@@ -49,16 +49,17 @@
     "name": "Venue Name",
     "address": "Full venue address",
     "mapsUrl": "",
-    "photo": ""
+    "photo": "assets/photos/venue.jpg"
   },
   "photos": {
-    "cover": "",
-    "couple": "",
-    "procession": "",
-    "haldi": ""
+    "cover": "assets/photos/cover.jpg",
+    "couple": "assets/photos/couple.jpg",
+    "procession": "assets/photos/procession.jpg",
+    "haldi": "assets/photos/haldi.jpg",
+    "venue": "assets/photos/venue.jpg"
   },
   "music": {
-    "src": ""
+    "src": "assets/music/audio18.mp3"
   },
   "ganeshaImage": "assets/image12.webp"
 }
