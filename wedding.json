@@ -1,0 +1,64 @@
+{
+  "language": "en",
+  "title": "Wedding Invitation",
+  "dateLine": "Add wedding dates",
+  "groom": {
+    "name": "Groom Name",
+    "parents": "S/o Mr. Groom’s Father & Smt. Groom’s Mother",
+    "grandparents": ""
+  },
+  "bride": {
+    "name": "Bride Name",
+    "parents": "D/o Mr. Bride’s Father & Smt. Bride’s Mother"
+  },
+  "families": {
+    "groom": "Groom Family",
+    "rsvp": "Your Family"
+  },
+  "schedule": [
+    {
+      "day": "Day One",
+      "date": "Add date",
+      "events": [
+        {
+          "name": "Haldi Ceremony",
+          "time": "Add time"
+        },
+        {
+          "name": "Mehndi Ceremony",
+          "time": "Add time"
+        }
+      ]
+    },
+    {
+      "day": "Day Two",
+      "date": "Add date",
+      "events": [
+        {
+          "name": "Wedding Ceremony",
+          "time": "Add time"
+        },
+        {
+          "name": "Reception",
+          "time": "Add time"
+        }
+      ]
+    }
+  ],
+  "venue": {
+    "name": "Venue Name",
+    "address": "Full venue address",
+    "mapsUrl": "",
+    "photo": ""
+  },
+  "photos": {
+    "cover": "",
+    "couple": "",
+    "procession": "",
+    "haldi": ""
+  },
+  "music": {
+    "src": ""
+  },
+  "ganeshaImage": "assets/image12.webp"
+}

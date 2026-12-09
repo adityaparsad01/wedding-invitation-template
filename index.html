@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2a0910"><title id="page-title">Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+@font-face{font-family:'Jost';font-weight:300;font-style:normal;font-display:swap;src:url(assets/font7.woff2) format('woff2')}@font-face{font-family:'Jost';font-weight:400;font-style:normal;font-display:swap;src:url(assets/font8.woff2) format('woff2')}@font-face{font-family:'Tiro Devanagari Hindi';font-weight:400;font-style:normal;font-display:swap;src:url(assets/font9.woff2) format('woff2')}@font-face{font-family:'Tiro Devanagari Hindi';font-weight:400;font-style:normal;font-display:swap;src:url(assets/font10.woff2) format('woff2')}
+:root{--g:#c9a24b;--gl:#f0d27c;--e:#0f4d3a;--m:#7a1f2b;--c:#fbf5e6}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#2a0910;overflow:hidden;font-family:'Jost',system-ui,sans-serif;font-variant-numeric:lining-nums;color:#2b2a26}
+#view{position:fixed;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 40%,#4a111d,#220710 80%)}
+#cv{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform:translate(-50%,-50%) scale(var(--k,.3));transform-origin:50% 50%;overflow:hidden;background:var(--c)}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 1.2s}.slide.on{opacity:1;visibility:visible}
+.bg{position:absolute;inset:-4%;background-size:cover;background-position:center;will-change:transform}
+.slide.on .bg{animation:kb 14s ease-out forwards}
+@keyframes kb{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.1) translateY(-1.5%)}}
+.b1{background-image:none;background:radial-gradient(ellipse at 50% 25%,#fff4d8,#c9a24b55 55%,#7a1f2b 100%)}
+.ov{position:absolute;inset:0}
+.col{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 70px}
+.rv{opacity:0}
+.slide.on .rv{animation:in 1.3s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*1s + .5s)}
+@keyframes in{from{opacity:0;transform:translateY(40px) scale(.97);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.hi{font-family:'Tiro Devanagari Hindi','Noto Serif Devanagari',serif;color:var(--m);line-height:1.8}
+.sf{font-family:'Forum',Georgia,serif;font-weight:400!important;letter-spacing:.05em}.it{font-family:'Pinyon Script','Brush Script MT',cursive;font-style:normal;font-weight:400!important;letter-spacing:0}.cz{font-family:'Jost',sans-serif;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+.cal{font-family:'Pinyon Script','Brush Script MT',cursive;font-weight:400;line-height:1.25;padding:0 .12em}
+.gold{background:linear-gradient(100deg,#c9a24b 30%,#fff3c4 50%,#c9a24b 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.slide.on .rv.gold{animation:in 1.3s cubic-bezier(.2,.7,.2,1) both,shine 5s linear 2.5s infinite;animation-delay:calc(var(--d,0)*1s + .5s),2.5s}
+@keyframes shine{from{background-position:120% 0}to{background-position:-120% 0}}
+.dv{display:flex;align-items:center;justify-content:center;gap:26px;width:640px}
+.dv i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gl))}.dv i:last-child{transform:scaleX(-1)}
+.dv b{width:16px;height:16px;transform:rotate(45deg);background:var(--gl);box-shadow:0 0 18px var(--gl)}
+.slide.on .dv i{transform-origin:right;animation:grow 1.4s ease-out both;animation-delay:calc(var(--d,0)*1s + .9s)}
+@keyframes grow{from{transform:scaleX(0)}}
+.frm{position:relative;overflow:hidden;border-radius:999px 999px 28px 28px;border:5px solid var(--g);box-shadow:0 0 0 12px #c9a24b26,0 0 0 14px #c9a24b88,0 30px 70px #0007;background:#fbf5e6}
+.frm img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
+.slide.on .frm img{animation:kz 14s ease-out forwards}@keyframes kz{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+.frm.wide{border-radius:46px}
+/* slide 1 */
+.s1 .halo{position:absolute;left:50%;top:420px;width:760px;height:760px;margin:-380px;border-radius:50%;background:radial-gradient(circle,#fff6cf 0,#f6dc8a66 35%,transparent 68%);opacity:0}
+.slide.on.s1 .halo{animation:halo 3s ease-out .1s forwards,pulse 5s ease-in-out 3s infinite}
+@keyframes halo{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}@keyframes pulse{50%{opacity:.7;transform:scale(1.08)}}
+.gan{width:210px;animation:float 6s ease-in-out infinite}.gan img{display:block;width:100%;height:auto;filter:drop-shadow(0 20px 40px #7a1f2b66)}
+@keyframes float{50%{transform:translateY(-14px)}}
+.slide.on .rv.gan{animation:in 1.6s cubic-bezier(.2,.7,.2,1) both,float 6s ease-in-out 2.2s infinite;animation-delay:1s,2.2s}
+.ln{width:300px;height:2px;background:linear-gradient(90deg,transparent,var(--g),transparent)}
+/* slide 2 */
+.s2{background:radial-gradient(ellipse at 50% 52%,#5a1424 0,#3a0a16 60%,#2a0710 100%)}.s2 .ov{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cpath d='M45 8l6 37-6 37-6-37z M8 45l37-6 37 6-37 6z' fill='%23c9a24b' fill-opacity='.05'/%3E%3C/svg%3E")}
+.s2 .t,.s2 .u{color:#f6e8c8}
+/* slide 3 */
+.s3 .ov,.s4 .ov{background:radial-gradient(ellipse at 50% 30%,#fffaf0,#f6ecd6 80%)}
+.day{display:flex;flex-direction:column;align-items:center;width:100%}
+.dh{font-family:'Jost',sans-serif;font-weight:500;color:var(--m);letter-spacing:.26em;text-transform:uppercase;font-size:30px}
+.dd{font-family:'Forum',serif;font-weight:400;color:var(--e);font-size:48px;line-height:1.15;margin:2px 0 4px}
+.orn{display:flex;align-items:center;gap:14px;margin:0 0 4px}.orn i{width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--g))}.orn i:last-child{transform:scaleX(-1)}.orn svg{width:34px;height:34px}
+.row{display:flex;align-items:baseline;width:100%;font-family:'Forum',serif;font-weight:400;font-size:37px;color:var(--e);margin:5px 0}
+.row i{flex:1;border-bottom:3px dotted var(--g);margin:0 14px;transform:translateY(-8px)}.row b{color:var(--m);white-space:nowrap;font-weight:600}
+.slide.on .row.rv{animation-name:inL}@keyframes inL{from{opacity:0;transform:translateX(-60px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.bar{width:430px}.bar img,.kal img{display:block;width:100%;height:auto}
+/* slide 3 - reference style: script label, art-deco caps date, tracked sans rows */
+.s3 .dh{font-family:'Pinyon Script',cursive;font-weight:400;text-transform:none;letter-spacing:.02em;font-size:50px;line-height:1.05;color:var(--m)}
+.s3 .dd{font-family:'Forum',serif;font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:44px;line-height:1.15;margin:0 0 4px;color:var(--e)}
+.s3 .orn{margin:0 0 6px}.s3 .orn i{width:110px}.s3 .orn svg{width:28px;height:28px}
+.s3 .row{font-family:'Jost',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.13em;font-size:27px;margin:4px 0;color:#2f3a33}
+.s3 .row i{border-bottom:2px dotted var(--g);transform:translateY(-6px)}
+.s3 .row b{font-weight:500;letter-spacing:.1em;color:var(--m);font-size:27px}
+.s3 .bar{width:250px}
+/* slide 4 */
+
+.pin{width:50px;height:66px;animation:drop 2.6s ease-in-out infinite}@keyframes drop{50%{transform:translateY(-10px)}}
+.btn{display:inline-block;margin-top:14px;padding:18px 48px;font-family:'Jost',sans-serif;font-weight:500;background:var(--m);color:#fbf5e6;text-decoration:none;letter-spacing:.2em;font-size:30px;text-transform:uppercase;border:2px solid var(--g);box-shadow:0 0 0 6px #c9a24b22}
+.glow{position:absolute;left:0;right:0;bottom:0;height:520px;background:radial-gradient(ellipse at 50% 100%,#ffd97a88,transparent 70%);opacity:0;pointer-events:none}
+.slide.on.s4 .glow{animation:gl 4s ease-in-out 6s infinite alternate}@keyframes gl{from{opacity:.2}to{opacity:1}}
+/* chrome */
+#tor{position:absolute;top:0;left:0;width:1080px;height:auto;z-index:40;pointer-events:none;transform-origin:50% 0;animation:sw 5s ease-in-out infinite}@keyframes sw{50%{transform:rotate(.6deg)}}
+#bars{position:absolute;left:30px;right:30px;top:150px;display:flex;gap:10px;z-index:50}
+#bars span{flex:1;height:6px;border-radius:3px;background:#c9a24b55;overflow:hidden;box-shadow:0 0 0 1px #fff6}#bars span i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),#fff3c4)}
+#bars span.done i{width:100%}#bars span.cur i{animation:pb linear forwards;animation-duration:var(--t)}@keyframes pb{to{width:100%}}
+#fx{position:absolute;inset:0;z-index:45;pointer-events:none;background:linear-gradient(105deg,transparent 40%,#fff8 50%,transparent 60%);transform:translateX(-120%)}#fx.go{animation:fx 1.2s}@keyframes fx{to{transform:translateX(120%)}}
+#fl{position:absolute;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.p{position:absolute;top:-90px;animation:fall linear infinite}.p svg{display:block;filter:drop-shadow(0 4px 4px #0004);animation:tum 4s ease-in-out infinite}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}50%{transform:translate(var(--s),980px) rotate(200deg)}100%{transform:translate(calc(var(--s)*-1),2030px) rotate(420deg);opacity:.95}}@keyframes tum{50%{transform:rotate3d(1,.4,0,70deg) scale(.9)}}
+.dust{position:absolute;bottom:-20px;width:8px;height:8px;border-radius:50%;background:#ffe9a0;box-shadow:0 0 14px 4px #f6d777aa;animation:rise linear infinite;opacity:0}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(var(--s),-1900px);opacity:0}}
+#end{position:absolute;inset:0;z-index:70;background:radial-gradient(circle,#4a111d,#220710);opacity:0;visibility:hidden;transition:opacity 2s,visibility 2s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;color:var(--gl)}
+#end.on{opacity:1;visibility:visible}#end .cal{font-size:120px}#end p{font:300 32px Jost;letter-spacing:.3em;text-transform:uppercase;animation:pl 2s infinite}
+@keyframes pl{50%{opacity:.35}}
+#mu{position:fixed;right:14px;bottom:max(16px,env(safe-area-inset-bottom));z-index:150;width:46px;height:46px;border-radius:50%;border:1px solid var(--g);background:#fbf5e6e6;font-size:19px;display:none;cursor:pointer}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 38%,#6a1727,#2a0910 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;transition:opacity 1.2s;overflow:hidden}#intro.gone{opacity:0;pointer-events:none}
+#gar{position:absolute;top:0;left:0;width:100%;height:auto}
+#intro h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(2.6rem,10vw,3.5rem);color:var(--gl);text-shadow:0 2px 12px #0008;margin-top:70px}
+#intro p{color:#f0dcc0;letter-spacing:.2em;font-size:.7rem;text-transform:uppercase;animation:pl 2s infinite;text-align:center;padding:0 20px}
+.env{position:relative;width:min(84vw,360px);aspect-ratio:1.45;perspective:1100px;cursor:pointer;animation:fo 3s ease-in-out infinite;transition:transform 1.4s,opacity 1.2s;margin-top:40px}.env.open{animation:none}.env.zoom{transform:scale(2.6);opacity:0}@keyframes fo{50%{transform:translateY(-8px)}}
+.env>*{position:absolute}
+.bk{inset:0;background:linear-gradient(#5c1222,#46101c);border-radius:6px;box-shadow:0 22px 50px #000b;z-index:0}
+.cd2{left:5%;right:5%;top:5%;bottom:6%;background:var(--c);border-radius:3px;box-shadow:0 0 0 1px #c9a24b inset,0 0 0 5px var(--c) inset,0 0 0 6px #c9a24b88 inset;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:9%;gap:2px;z-index:2;transition:transform 1.1s .75s cubic-bezier(.2,.8,.2,1)}
+.cd2 .k{font:500 clamp(.5rem,2.2vw,.66rem) Jost,sans-serif;letter-spacing:.28em;color:#8a6420;text-transform:uppercase}
+.cd2 .cal{font-size:clamp(1.8rem,8vw,2.6rem);color:var(--m);line-height:1.15}
+.cd2 .dt{font:400 clamp(.55rem,2.4vw,.72rem) Jost,sans-serif;letter-spacing:.16em;color:#5a4a36}
+.fr{left:0;top:0;width:100%;height:100%;z-index:3;filter:drop-shadow(0 -2px 3px #0005)}
+.fpw{left:0;right:0;top:0;height:62%;z-index:5;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.1,.3,1),z-index 0s .4s;filter:drop-shadow(0 4px 5px #0006)}
+.fpw svg{display:block;width:100%;height:100%}
+.sl{left:50%;top:62%;width:64px;height:64px;margin:-32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbe7a6,#b88d33 70%,#8f6a20);border:2px solid #f1d58a;z-index:6;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px #000a,inset 0 0 0 5px #a77f2b55;transition:opacity .4s,transform .4s;font:400 30px 'Pinyon Script',cursive;color:#5a1222}
+.env.open .fpw{transform:rotateX(180deg);z-index:1}.env.open .sl{opacity:0;transform:scale(1.8)}.env.open .cd2{transform:translateY(-60%)}
+.sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#f6dd8e;box-shadow:0 0 8px #f6dd8e;animation:bst 1.2s forwards;z-index:9}@keyframes bst{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+@media(prefers-reduced-motion:reduce){.p,.dust,#tor,.env,.gan,.pin,.halo{animation:none!important}.slide.on .bg{animation:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="mc" viewBox="0 0 90 90"><g fill="none" stroke="#c9a24b" stroke-width="1"><path d="M0 0H70M0 0V70"/><path d="M0 0C30 4 50 24 54 54C24 50 4 30 0 0Z"/><path d="M0 0C18 10 26 26 28 28"/><circle cx="26" cy="26" r="6"/><circle cx="26" cy="26" r="2" fill="#c9a24b"/><path d="M44 8l4 4-4 4-4-4zM8 44l4 4-4 4-4-4z" fill="#c9a24b"/><path d="M60 0c0 8 6 12 12 12M0 60c8 0 12 6 12 12"/></g></symbol>
+<symbol id="spk" viewBox="-6 -6 12 12"><path d="M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6Z" fill="#c9a24b"/></symbol>
+<symbol id="fl4" viewBox="-12 -12 24 24"><g fill="#c9a24b"><ellipse rx="3" ry="10"/><ellipse rx="3" ry="10" transform="rotate(60)"/><ellipse rx="3" ry="10" transform="rotate(120)"/><circle r="3" fill="#7a1f2b"/></g></symbol>
+<linearGradient id="fpG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a62c47"/><stop offset="1" stop-color="#7d1b31"/></linearGradient><linearGradient id="frG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8f2139"/><stop offset="1" stop-color="#651427"/></linearGradient>
+<radialGradient id="go"><stop offset="0" stop-color="#fbbf3a"/><stop offset="1" stop-color="#dd6e0b"/></radialGradient>
+<radialGradient id="gm"><stop offset="0" stop-color="#fdd24d"/><stop offset="1" stop-color="#ee9a17"/></radialGradient>
+<radialGradient id="gi"><stop offset="0" stop-color="#f9ad2a"/><stop offset="1" stop-color="#c0580a"/></radialGradient>
+<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3c1"/><stop offset=".55" stop-color="#e0476b"/><stop offset="1" stop-color="#9c1f43"/></linearGradient>
+<radialGradient id="jg"><stop offset="0" stop-color="#fffef8"/><stop offset="1" stop-color="#efe6cf"/></radialGradient>
+<symbol id="mg" viewBox="-50 -50 100 100"><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(0.0)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(25.7)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(51.4)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(77.1)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(102.9)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(128.6)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(154.3)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(180.0)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(205.7)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(231.4)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(257.1)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(282.9)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(308.6)"/><ellipse cy="-31" rx="8.5" ry="17" fill="url(#go)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(334.3)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(15.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(45.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(75.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(105.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(135.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(165.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(195.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(225.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(255.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(285.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(315.0)"/><ellipse cy="-21" rx="7.5" ry="14" fill="url(#gm)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(345.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(8.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(48.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(88.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(128.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(168.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(208.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(248.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(288.0)"/><ellipse cy="-12" rx="6" ry="11" fill="url(#gi)" stroke="#a94b05" stroke-width=".5" stroke-opacity=".45" transform="rotate(328.0)"/><circle r="6.5" fill="#8a3d05"/><circle r="3" fill="#c97410"/></symbol>
+<symbol id="rp" viewBox="-40 -40 80 80"><path d="M0-34C24-32 34-8 26 14C18 34-12 36-26 18C-36 0-24-30 0-34Z" fill="url(#rg)"/><path d="M-4-26C-14-12-14 6-6 22" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M0-30V28" stroke="#7a1030" stroke-opacity=".25" stroke-width=".8"/></symbol>
+<symbol id="jm" viewBox="-30 -30 60 60"><ellipse cy="-14" rx="7" ry="15" fill="url(#jg)" stroke="#d9c89a" stroke-width=".6" transform="rotate(0)"/><ellipse cy="-14" rx="7" ry="15" fill="url(#jg)" stroke="#d9c89a" stroke-width=".6" transform="rotate(72)"/><ellipse cy="-14" rx="7" ry="15" fill="url(#jg)" stroke="#d9c89a" stroke-width=".6" transform="rotate(144)"/><ellipse cy="-14" rx="7" ry="15" fill="url(#jg)" stroke="#d9c89a" stroke-width=".6" transform="rotate(216)"/><ellipse cy="-14" rx="7" ry="15" fill="url(#jg)" stroke="#d9c89a" stroke-width=".6" transform="rotate(288)"/><circle r="4" fill="#f2c94c"/></symbol>
+
+</defs></svg>
+<div id="intro"><svg id="gar" viewBox="0 0 400 130"></svg><h2>You&rsquo;re Invited</h2><div class="env" id="env"><div class="bk"></div><div class="cd2"><span class="k">The Wedding of</span><div class="cal" id="intro-couple">Bride &amp; Groom</div><span class="dt" id="intro-date">Add wedding dates</span></div><svg class="fr" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 4L50 58L100 4V100H0Z" fill="url(#frG)"/><path d="M0 100L44 54M100 100L56 54" stroke="#00000033" stroke-width=".6" fill="none"/><path d="M3 9L50 61L97 9V97H3Z" fill="none" stroke="#e3c06a88" stroke-width=".5" vector-effect="non-scaling-stroke"/></svg><div class="fpw"><svg viewBox="0 0 100 62" preserveAspectRatio="none"><path d="M0 0H100L52 61Q50 62.5 48 61Z" fill="url(#fpG)" stroke="#e3c06a" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg></div><div class="sl" id="couple-initials">B&thinsp;G</div></div><p id="hint">Tap the envelope to open your invitation</p></div>
+<div id="view"><div id="cv">
+
+<!-- SLIDE 1 -->
+<section class="slide s1"><div class="bg b1"></div><div class="ov" style="background:linear-gradient(#fbf5e6e0 0,#fbf5e6c0 30%,#fbf5e660 42%,#fbf5e600 50%)"></div><div class="halo"></div>
+<div class="col" style="top:215px">
+<div class="rv hi" style="--d:.2;font-size:58px;color:var(--m);font-weight:400">॥ श्री गणेशाय नमः ॥</div>
+<div class="rv gan" style="margin-top:22px"><img alt="Lord Ganesha" src="assets/image12.webp"></div>
+<div class="rv ln" style="--d:1.6;margin:26px 0 18px"></div>
+<div class="rv hi" style="--d:1.9;font-size:42px">विघ्न हरण मंगलकरण गणनायक गणराज।<br>प्रथम निमंत्रण आपको, पूरण कीज्यो काज॥</div>
+<div class="rv cz" id="hero-date" style="--d:2.5;margin-top:30px;font-size:28px;color:var(--m)">Add wedding dates</div>
+</div></section>
+
+<!-- SLIDE 2 -->
+<section class="slide s2"><div class="ov"></div>
+<div class="col t" style="top:205px">
+<div class="rv sf" id="groom-family" style="--d:0;font-size:38px;font-weight:600;color:var(--gl)">Groom Family</div>
+<div class="rv sf it" style="--d:.5;font-size:46px;line-height:1.3;margin-top:8px">invite you to grace &amp; bless the marriage ceremony<br>of their beloved son</div>
+<div class="rv cal gold" id="groom-name" style="--d:1.3;font-size:140px;margin-top:4px;white-space:nowrap">Groom Name</div>
+<div class="rv sf" id="groom-parents" style="--d:1.8;font-size:28px;line-height:1.3;color:var(--gl);font-weight:500;margin-top:-6px"></div>
+</div>
+<div class="col" id="couple-photo-wrap" style="top:700px"><div class="rv frm" style="--d:2.2;width:470px;height:620px"><img id="couple-photo" alt="Wedding couple" src=""></div></div>
+<div class="col u" style="bottom:160px">
+<div class="rv dv" style="--d:2.8;width:560px"><i></i><span class="cal" style="font-size:96px;color:var(--gl);line-height:1">weds</span><i></i></div>
+<div class="rv cal gold" id="bride-name" style="--d:3.4;font-size:140px;white-space:nowrap;margin-top:-10px">Bride Name</div>
+<div class="rv sf" id="bride-parents" style="--d:3.9;font-size:32px;font-weight:600;margin-top:-6px">Bride family details</div>
+<div class="rv cz" id="bride-location" style="--d:4.3;font-size:24px;color:var(--gl);margin-top:12px;line-height:1.4"></div>
+</div></section>
+
+<!-- SLIDE 3 -->
+<section class="slide s3"><div class="ov"></div>
+<div class="col" id="schedule-container" style="top:190px;gap:0">
+<div id="schedule-list"></div>
+</div>
+<div class="col" id="haldi-photo-wrap" style="bottom:60px"><div class="rv frm" style="--d:7.2;width:230px;height:318px"><img id="haldi-photo" alt="Wedding function" style="object-position:50% 30%" src=""></div></div></section>
+
+<!-- SLIDE 4 -->
+<section class="slide s4"><div class="ov"></div><div class="glow"></div>
+<div class="col" style="top:175px">
+<div class="rv kal" style="--d:0;width:170px"><img alt="" src="assets/image16.webp"></div>
+<div class="rv dh" style="--d:.4;margin-top:6px;font-size:40px">Venue</div>
+<div class="rv ln" style="--d:.6;margin:12px 0 14px"></div>
+<div class="rv sf gold" id="venue-name" style="--d:.9;font-size:64px;font-weight:700;line-height:1.15;background-image:linear-gradient(100deg,#8a6420 30%,#e6c25f 50%,#8a6420 70%)">Venue Name</div>
+<div class="rv" style="--d:1.6;margin-top:8px"><svg class="pin" viewBox="0 0 70 92"><path d="M35 2C17 2 3 16 3 34c0 24 32 56 32 56s32-32 32-56C67 16 53 2 35 2Z" fill="#7a1f2b" stroke="#c9a24b" stroke-width="3"/><circle cx="35" cy="34" r="12" fill="#f0d27c"/></svg></div>
+<div class="rv sf" id="venue-address" style="--d:1.9;font-size:29px;letter-spacing:.03em;color:#3a3a34;line-height:1.35;margin-top:4px">Full venue address</div>
+<a class="rv btn" id="venue-directions" style="--d:2.2" href="#" target="_blank" rel="noopener">Get Directions</a>
+<div class="rv hi" style="--d:3;font-size:36px;margin-top:18px;line-height:1.7">सर्वमंगल मांगल्ये, शिवे सर्वार्थ साधिके।<br>शरण्यें त्र्यम्बके गौरी, नारायणी नमोऽस्तुते॥</div>
+</div>
+<div class="col" id="venue-photo-wrap" style="top:1110px"><div class="rv frm wide" style="--d:3.6;width:880px;height:430px"><img id="venue-photo" alt="Wedding venue" style="object-position:72% 50%" src=""></div></div>
+<div class="col" style="bottom:150px">
+<div class="rv cz" style="--d:4.2;font-size:26px;color:var(--m)">R.S.V.P.</div><div class="rv sf" id="rsvp-family" style="--d:4.3;font-size:46px;color:var(--e);font-weight:700;margin-top:2px">Your Family</div>
+<div class="rv sf it" style="--d:4.6;font-size:46px;color:var(--m);line-height:1.3;margin-top:8px">With best compliments from all relatives &amp; friends</div>
+</div></section>
+
+<svg id="tor" viewBox="0 0 400 56"></svg><div id="bars"></div><div id="fx"></div><div id="fl"></div>
+<div id="end"><div class="cal" id="end-couple">Bride &amp; Groom</div><p>Tap to replay</p></div>
+</div></div>
+<button id="mu" type="button" aria-label="Toggle music">&#128266;</button>
+<audio id="aud" loop preload="auto"></audio>
+<script>
+const $=s=>document.querySelector(s),A=$('#aud'),M=$('#mu'),cv=$('#cv');
+function fit(){const k=Math.min(innerWidth/1080,innerHeight/1920);cv.style.setProperty('--k',k)}fit();addEventListener('resize',fit);
+function gar(el,W,sag,sz,len){let y0=sz/2,g='<path d="M-10 '+y0+'Q'+W/2+' '+(y0+sag*2)+' '+(W+10)+' '+y0+'" fill="none" stroke="#3d6b2e" stroke-width="3"/>',n=Math.round(W/(sz*.85));for(let i=0;i<=n;i++){const t=i/n,x=-10+(W+20)*t,y=y0+4*t*(1-t)*sag;if(i%2)g+='<path d="M'+x+' '+y+'V'+(y+len)+'" stroke="#d8a02a" stroke-width="1.5"/><use href="#mg" x="'+(x-sz*.3)+'" y="'+(y+len-sz*.3)+'" width="'+sz*.6+'" height="'+sz*.6+'"/>';g+='<use href="#mg" x="'+(x-sz/2)+'" y="'+(y-sz/2)+'" width="'+sz+'" height="'+sz+'"/>'}el.innerHTML=g}
+gar($('#gar'),400,56,30,26);gar($('#tor'),400,12,24,14);
+const F=$('#fl'),ty=['mg','rp','jm','rp','mg','rp'];
+for(let k=0;k<20;k++){const d=document.createElement('div'),z=50+Math.random()*44;d.className='p';d.style.cssText='left:'+Math.random()*100+'%;animation-duration:'+(10+Math.random()*8)+'s;animation-delay:'+Math.random()*12+'s;--s:'+(50+Math.random()*130)+'px';d.innerHTML='<svg width="'+z+'" height="'+z+'" style="animation-delay:'+Math.random()*3+'s"><use href="#'+ty[k%6]+'"/></svg>';F.appendChild(d)}
+for(let k=0;k<34;k++){const d=document.createElement('i');d.className='dust';d.style.cssText='left:'+Math.random()*100+'%;animation-duration:'+(8+Math.random()*9)+'s;animation-delay:'+Math.random()*10+'s;--s:'+(-80+Math.random()*160)+'px;transform-origin:center;width:'+(5+Math.random()*8)+'px;height:'+(5+Math.random()*8)+'px';F.appendChild(d)}
+const slides=[...document.querySelectorAll('.slide')],DUR=[8000,11000,16000,14000],B=$('#bars'),E=$('#end');
+slides.forEach(()=>B.appendChild(document.createElement('span')).appendChild(document.createElement('i')));
+let cur=-1,tm,live=false;
+function show(n){if(!live)return;E.classList.remove('on');if(n>=slides.length)n=0;if(n<0)n=0;cur=n;
+slides.forEach((s,i)=>s.classList.toggle('on',i===n));
+[...B.children].forEach((b,i)=>{b.className=i<n?'done':i===n?'cur':'';b.style.setProperty('--t',DUR[i]+'ms');if(i===n){b.className='';void b.offsetWidth;b.className='cur'}});
+const f=$('#fx');f.classList.remove('go');void f.offsetWidth;f.classList.add('go');
+clearTimeout(tm);tm=setTimeout(()=>{if(n<slides.length-1)show(n+1);else{E.classList.add('on');cur=slides.length}},DUR[n])}
+function go(d){if(!live)return;if(cur>=slides.length)return show(0);show(cur+d)}
+let tx=0,ty0=0;
+$('#view').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+$('#view').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty0;if(Math.abs(dx)>50||Math.abs(dy)>50){go((Math.abs(dy)>Math.abs(dx)?dy:dx)<0?1:-1);e.preventDefault()}},{passive:false});
+$('#view').addEventListener('click',e=>{if(e.target.closest('a')||!live)return;const r=cv.getBoundingClientRect();go(e.clientX-r.left<r.width*.3?-1:1)});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown')go(1);if(e.key==='ArrowLeft'||e.key==='ArrowUp')go(-1)});
+$('#env').onclick=()=>{const e=$('#env');if(e.classList.contains('open'))return;e.classList.add('open');$('#hint').style.display='none';
+for(let k=0;k<18;k++){const s=document.createElement('i');s.className='sp';const a=k/18*6.28,r=60+Math.random()*90;s.style.cssText='left:50%;top:62%;--x:'+Math.cos(a)*r+'px;--y:'+Math.sin(a)*r+'px';e.appendChild(s)}
+try{A.volume=.9;A.play().then(()=>{M.innerHTML='&#128266;'}).catch(()=>{M.innerHTML='&#128263;'})}catch(x){}M.style.display=A.getAttribute('src')?'block':'none';
+setTimeout(()=>e.classList.add('zoom'),2400);setTimeout(()=>{$('#intro').classList.add('gone');live=true;show(0)},3000)};
+let wasOn=false;M.onclick=()=>{if(A.paused){A.play().catch(()=>{});M.innerHTML='&#128266;'}else{A.pause();M.innerHTML='&#128263;'}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){wasOn=!A.paused;A.pause()}else if(wasOn&&live){A.play().catch(()=>{})}});
+
+function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function put(id,value){const el=document.getElementById(id);if(el)el.textContent=value??''}
+function setPhoto(id,wrapId,src,alt){const img=document.getElementById(id),wrap=document.getElementById(wrapId);if(!img||!wrap)return;if(src){img.src=src;img.alt=alt||'Wedding photo';wrap.style.display=''}else{img.removeAttribute('src');wrap.style.display='none'}}
+function renderSchedule(items=[]){const host=$('#schedule-list');if(!host)return;host.innerHTML=items.map((day,i)=>`<div class="day rv" style="--d:${i*1.7};margin-top:${i?14:0}px"><div class="dh">${esc(day.day||'Wedding Day')}</div><div class="dd">${esc(day.date||'Add date')}</div><div class="orn"><i></i><svg><use href="#fl4"/></svg><i></i></div>${(day.events||[]).map((event,j)=>`<div class="row rv" style="--d:${i*1.7+.5+j*.25}">${esc(event.name||'Function')}<i></i><b>${esc(event.time||'')}</b></div>`).join('')}</div>`).join('')}
+async function loadWeddingConfig(){try{const response=await fetch('wedding.json',{cache:'no-store'});if(!response.ok)throw new Error('wedding.json could not be loaded');const c=await response.json();const groom=c.groom||{},bride=c.bride||{},venue=c.venue||{},photos=c.photos||{},families=c.families||{},music=c.music||{};document.title=c.title||'Wedding Invitation';document.documentElement.lang=c.language||'en';put('page-title',c.title||'Wedding Invitation');put('intro-couple',`${groom.name||'Groom Name'} & ${bride.name||'Bride Name'}`);put('intro-date',c.dateLine||'Add wedding dates');put('hero-date',c.dateLine||'Add wedding dates');put('couple-initials',`${(groom.name||'G').trim().charAt(0)} ${(bride.name||'B').trim().charAt(0)}`);put('groom-family',families.groom||'Groom Family');put('groom-name',groom.name||'Groom Name');put('groom-parents',[groom.parents,groom.grandparents].filter(Boolean).join(' · '));put('bride-name',bride.name||'Bride Name');put('bride-parents',bride.parents||'');put('bride-location',bride.location||'');put('venue-name',venue.name||'Venue Name');put('venue-address',venue.address||'');put('rsvp-family',families.rsvp||'Your Family');put('end-couple',`${groom.name||'Groom Name'} & ${bride.name||'Bride Name'}`);const directions=$('#venue-directions');if(venue.mapsUrl){directions.href=venue.mapsUrl;directions.style.display='inline-block'}else{directions.style.display='none'}setPhoto('couple-photo','couple-photo-wrap',photos.couple,'Wedding couple');setPhoto('haldi-photo','haldi-photo-wrap',photos.haldi,'Wedding function');setPhoto('venue-photo','venue-photo-wrap',venue.photo||photos.venue,'Wedding venue');const cover=document.querySelector('.b1');if(cover&&photos.cover)cover.style.backgroundImage=`url("${photos.cover.replace(/["\\]/g,'')}")`;const ganesha=document.querySelector('.gan img');if(ganesha&&c.ganeshaImage)ganesha.src=c.ganeshaImage;renderSchedule(c.schedule||[]);if(music.src){A.src=music.src;M.style.display='block'}else{A.removeAttribute('src');M.style.display='none'}}catch(error){console.error('Wedding configuration:',error)}}
+loadWeddingConfig();
+
+</script></body></html>
