@@ -65,14 +65,14 @@
     "name": "Andaaz Mansion Banquet",
     "address": "63, Rama Rd, opposite Kirti Nagar, Block B, Najafgarh Road Industrial Area, New Delhi, Delhi, 110015",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Andaaz+Mansion+Banquet%2C+63%2C+Rama+Rd%2C+New+Delhi%2C+Delhi+110015",
-    "photo": "assets/photos/venue.jpg"
+    "photo": "assets/photos/venue.jpg?v=20261218"
   },
   "photos": {
-    "cover": "assets/photos/cover.jpg",
-    "couple": "assets/photos/couple.jpg",
-    "procession": "assets/photos/procession.jpg",
-    "haldi": "assets/photos/haldi.jpg",
-    "venue": "assets/photos/venue.jpg"
+    "cover": "assets/photos/cover.jpg?v=20261218",
+    "couple": "assets/photos/couple.jpg?v=20261218",
+    "procession": "assets/photos/procession.jpg?v=20261218",
+    "haldi": "assets/photos/haldi.jpg?v=20261218",
+    "venue": "assets/photos/venue.jpg?v=20261218"
   },
   "music": {
     "src": "assets/music/audio18.mp3"
