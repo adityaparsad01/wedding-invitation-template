@@ -1,54 +1,60 @@
 {
   "language": "en",
-  "title": "Wedding Invitation",
-  "dateLine": "Add wedding dates",
+  "title": "Harpreet Kaur Weds Arjun Grewal",
+  "dateLine": "25th - 27th January 2027",
   "groom": {
-    "name": "Groom Name",
-    "parents": "S/o Mr. Groom’s Father & Smt. Groom’s Mother",
+    "name": "Arjun Grewal",
+    "parents": "S/o Mr. Sundeep Grewal & Mrs. Ranjana Grewal",
     "grandparents": ""
   },
   "bride": {
-    "name": "Bride Name",
-    "parents": "D/o Mr. Bride’s Father & Smt. Bride’s Mother"
+    "name": "Harpreet Kaur",
+    "parents": "D/o Mr. Randhir Singh & Mrs. Poonam"
   },
   "families": {
-    "groom": "Groom Family",
-    "rsvp": "Your Family"
+    "groom": "Grewal Family",
+    "rsvp": "Grewal & Kaur Families"
   },
   "schedule": [
     {
       "day": "Day One",
-      "date": "Add date",
+      "date": "25th January 2027",
       "events": [
         {
-          "name": "Haldi Ceremony",
-          "time": "Add time"
-        },
-        {
-          "name": "Mehndi Ceremony",
-          "time": "Add time"
+          "name": "Mata Ki Chauki",
+          "time": "6:00 PM"
         }
       ]
     },
     {
       "day": "Day Two",
-      "date": "Add date",
+      "date": "26th January 2027",
+      "events": [
+        {
+          "name": "Haldi Ceremony",
+          "time": "12:00 PM"
+        },
+        {
+          "name": "Mehendi Ceremony",
+          "time": "7:00 PM"
+        }
+      ]
+    },
+    {
+      "day": "Day Three",
+      "date": "27th January 2027",
       "events": [
         {
           "name": "Wedding Ceremony",
-          "time": "Add time"
-        },
-        {
-          "name": "Reception",
-          "time": "Add time"
+          "time": "8:00 PM"
         }
       ]
     }
   ],
   "venue": {
-    "name": "Venue Name",
-    "address": "Full venue address",
-    "mapsUrl": "",
+    "name": "Andaaz Mansion Banquet",
+    "address": "63, Rama Rd, opposite Kirti Nagar, Block B, Najafgarh Road Industrial Area, New Delhi, Delhi, 110015",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Andaaz+Mansion+Banquet%2C+63%2C+Rama+Rd%2C+New+Delhi%2C+Delhi+110015",
     "photo": "assets/photos/venue.jpg"
   },
   "photos": {
