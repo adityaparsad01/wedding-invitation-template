@@ -45,8 +45,18 @@
       "date": "27th January 2027",
       "events": [
         {
-          "name": "Wedding Ceremony",
+          "name": "Wedding Ceremony & Varmala",
           "time": "8:00 PM"
+        }
+      ]
+    },
+    {
+      "day": "Day Four",
+      "date": "28th January 2027",
+      "events": [
+        {
+          "name": "Laavan & Phere",
+          "time": "4:00 AM"
         }
       ]
     }
