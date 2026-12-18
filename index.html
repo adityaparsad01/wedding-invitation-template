@@ -20,11 +20,11 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 
 #view{position:fixed;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 40%,#3A124F,#170B2E 80%)}
 #cv{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform:translate(-50%,-50%) scale(var(--k,.3));transform-origin:50% 50%;overflow:hidden;background:var(--c);box-shadow:0 30px 100px #000c}
-.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 1.2s}
-.slide.on{opacity:1;visibility:visible}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(1.035);transition:opacity 1.15s cubic-bezier(.4,0,.2,1),transform 1.4s cubic-bezier(.2,.7,.2,1),visibility 1.15s}
+.slide.on{opacity:1;visibility:visible;transform:scale(1)}
 .bg{position:absolute;inset:-4%;background-size:cover;background-position:center;will-change:transform}
 .slide.on .bg{animation:kb 14s ease-out forwards}
-@keyframes kb{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.09) translateY(-1.2%)}}
+@keyframes kb{from{transform:scale(1.01) translateY(0)}to{transform:scale(1.09) translateY(-1.4%)}}
 .b1{background-color:#FFF4DE;background-image:radial-gradient(ellipse at 50% 25%,#FFF0C2,#F4B40055 55%,#C2185B 100%)}
 .ov{position:absolute;inset:0}
 .col{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 70px}
@@ -49,15 +49,22 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 @keyframes grow{from{transform:scaleX(0)}}
 
 .frm{position:relative;overflow:hidden;border-radius:999px 999px 28px 28px;border:5px solid var(--g);box-shadow:0 0 0 12px #F4B40026,0 0 0 14px #F4B40088,0 30px 70px #0007;background:#FFF4DE}
-.frm::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,244,210,.28) 50%,transparent 65%);transform:translateX(-120%);pointer-events:none}
-.slide.on .frm::after{animation:sheen 4.5s ease-in-out 2.5s infinite}
+.slide.on .frm{animation:in 1.3s cubic-bezier(.2,.7,.2,1) both,frmGlow 4.5s ease-in-out 2s infinite;animation-delay:calc(var(--d,0)*1s + .45s),2s}
+@keyframes frmGlow{0%,100%{box-shadow:0 0 0 12px #F4B40026,0 0 0 14px #F4B40088,0 30px 70px #0007}50%{box-shadow:0 0 0 14px #F4B40044,0 0 0 18px #FFD166bb,0 34px 85px rgba(244,180,0,.35)}}
+.frm::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,244,210,.32) 50%,transparent 65%);transform:translateX(-120%);pointer-events:none}
+.slide.on .frm::after{animation:sheen 4.2s ease-in-out 2.2s infinite}
 @keyframes sheen{0%,55%{transform:translateX(-120%)}100%{transform:translateX(130%)}}
-.frm img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:50% 35%}
-.slide.on .frm img{animation:kz 14s ease-out forwards}
-@keyframes kz{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+.frm img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:50% 35%;will-change:transform}
+.slide.on .frm img{animation:kz 14s ease-in-out forwards}
+@keyframes kz{0%{transform:scale(1.01) translateY(0)}50%{transform:scale(1.06) translateY(-1%)}100%{transform:scale(1.09) translateY(-1.8%)}}
 .frm.wide{border-radius:42px}
+.float-wrap{animation:frmFloat 6.5s ease-in-out infinite}
+@keyframes frmFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
 /* Slide 1: Cover & Ganesha */
+.s1 .rays{position:absolute;left:50%;top:430px;width:960px;height:960px;margin:-480px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,224,138,.26) 0deg 8deg,transparent 8deg 20deg);-webkit-mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.7) 36%,transparent 68%);mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.7) 36%,transparent 68%);opacity:0;pointer-events:none}
+.slide.on.s1 .rays{animation:halo 2.6s ease-out .1s forwards,spin 42s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 .s1 .halo{position:absolute;left:50%;top:430px;width:740px;height:740px;margin:-370px;border-radius:50%;background:radial-gradient(circle,#fff6cf 0,#f6dc8a55 38%,transparent 70%);opacity:0;pointer-events:none}
 .slide.on.s1 .halo{animation:halo 3s ease-out .1s forwards,pulse 5s ease-in-out 3s infinite}
 @keyframes halo{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
@@ -68,13 +75,19 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 .slide.on .rv.gan{animation:in 1.6s cubic-bezier(.2,.7,.2,1) both,float 6s ease-in-out 2.2s infinite;animation-delay:.9s,2.2s}
 .ln{width:320px;height:2px;background:linear-gradient(90deg,transparent,var(--g),transparent)}
 .hero-badge{margin-top:26px;padding:16px 46px;border-radius:999px;background:linear-gradient(135deg,rgba(255,244,222,.92),rgba(255,232,184,.88));border:2px solid #F4B400;box-shadow:0 12px 34px rgba(125,23,78,.18),0 0 0 5px rgba(244,180,0,.18)}
+.slide.on .hero-badge{animation:in 1.3s cubic-bezier(.2,.7,.2,1) both,badgePulse 4s ease-in-out 3s infinite;animation-delay:calc(var(--d,0)*1s + .45s),3s}
+@keyframes badgePulse{50%{box-shadow:0 14px 40px rgba(194,24,91,.28),0 0 0 8px rgba(244,180,0,.32)}}
 .hero-badge .cal{font-size:56px;color:var(--m);line-height:1.1}
 .hero-badge .cz{font-size:24px;color:var(--e);margin-top:4px;letter-spacing:.22em}
 
 /* Slide 2: Couple Announcement */
 .s2{background:radial-gradient(ellipse at 50% 52%,#4A174F 0,#25103D 60%,#170B2E 100%)}
 .s2 .ov{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cpath d='M45 8l6 37-6 37-6-37z M8 45l37-6 37 6-37 6z' fill='%23c9a24b' fill-opacity='.055'/%3E%3C/svg%3E")}
-.s2 .aura{position:absolute;left:50%;top:1005px;width:720px;height:780px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,209,102,.22),rgba(194,24,91,.12) 45%,transparent 72%);pointer-events:none}
+.s2 .aura{position:absolute;left:50%;top:1005px;width:760px;height:820px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,209,102,.26),rgba(194,24,91,.16) 45%,transparent 72%);pointer-events:none}
+.slide.on.s2 .aura{animation:auraBreath 5s ease-in-out infinite}
+@keyframes auraBreath{50%{transform:translate(-50%,-50%) scale(1.08);opacity:.85}}
+.s2 .mandala{position:absolute;left:50%;top:1000px;width:780px;height:780px;margin:-390px;opacity:.16;pointer-events:none}
+.slide.on.s2 .mandala{animation:spin 60s linear infinite}
 .s2 .t,.s2 .u{color:#FFF0D0}
 
 /* Slide 3: Festivities Schedule + Haldi Portrait */
@@ -97,17 +110,31 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 .s4v{background:radial-gradient(ellipse at 50% 44%,#5B154A 0,#2B1040 58%,#170B2E 100%);color:#FFF0D0}
 .s4v .ov{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Ccircle cx='60' cy='60' r='1.5' fill='%23FFD166' fill-opacity='.25'/%3E%3Ccircle cx='20' cy='30' r='1' fill='%23FFD166' fill-opacity='.18'/%3E%3Ccircle cx='95' cy='90' r='1.2' fill='%23FFD166' fill-opacity='.2'/%3E%3C/svg%3E")}
 .s4v .halo2{position:absolute;left:50%;top:890px;width:960px;height:640px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(244,180,0,.22),rgba(194,24,91,.16) 46%,transparent 72%);pointer-events:none}
+.slide.on.s4v .halo2{animation:auraBreath 5s ease-in-out infinite}
+.fw{position:absolute;width:240px;height:240px;border-radius:50%;pointer-events:none;opacity:0;background:radial-gradient(circle,rgba(255,224,138,.9) 0,rgba(255,156,203,.45) 26%,rgba(244,180,0,.15) 48%,transparent 70%)}
+.slide.on.s4v .fw{animation:fwBurst 4.2s ease-out infinite}
+.fw.f1{left:55px;top:430px;animation-delay:.4s!important}
+.fw.f2{right:55px;top:450px;animation-delay:1.9s!important}
+.fw.f3{left:120px;top:1140px;width:180px;height:180px;animation-delay:2.8s!important}
+.fw.f4{right:110px;top:1150px;width:180px;height:180px;animation-delay:1.1s!important}
+@keyframes fwBurst{0%{transform:scale(.15);opacity:0}22%{opacity:.85}65%{transform:scale(1.15);opacity:.25}100%{transform:scale(1.35);opacity:0}}
 .cd-grid{display:flex;gap:24px;margin-top:24px}
 .cd-box{width:170px;padding:22px 12px;border-radius:26px;background:linear-gradient(160deg,rgba(255,244,222,.13),rgba(244,180,0,.07));border:1.5px solid rgba(255,209,102,.55);box-shadow:0 16px 36px rgba(0,0,0,.35),inset 0 0 22px rgba(255,209,102,.08);backdrop-filter:blur(4px)}
-.cd-box strong{display:block;font-family:'Forum',Georgia,serif;font-size:64px;font-weight:400;line-height:1;color:var(--gl)}
+.cd-box strong{display:block;font-family:'Forum',Georgia,serif;font-size:64px;font-weight:400;line-height:1;color:var(--gl);transition:transform .25s}
+.cd-box strong.tick{animation:cdPop .35s ease-out}
+@keyframes cdPop{0%{transform:scale(1.18);color:#fff}100%{transform:scale(1)}}
 .cd-box span{display:block;margin-top:8px;font-family:'Jost',sans-serif;font-size:20px;letter-spacing:.22em;text-transform:uppercase;color:#F8E1BA}
 
 /* Slide 5: Venue & RSVP */
 .kal img{display:block;width:100%;height:auto}
 .s5 .dh{font-family:'Jost',sans-serif;font-weight:500;color:var(--m);letter-spacing:.26em;text-transform:uppercase;font-size:30px}
-.pin{width:48px;height:64px;animation:drop 2.6s ease-in-out infinite}
+.pin-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center}
+.pin-ring{position:absolute;bottom:2px;width:54px;height:18px;border-radius:50%;border:2px solid var(--m);opacity:0;animation:pinRipple 2.6s ease-out infinite}
+@keyframes pinRipple{0%{transform:scale(.3);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+.pin{width:48px;height:64px;animation:drop 2.6s ease-in-out infinite;position:relative;z-index:2}
 @keyframes drop{50%{transform:translateY(-10px)}}
-.btn{display:inline-block;margin-top:14px;padding:18px 48px;font-family:'Jost',sans-serif;font-weight:500;background:linear-gradient(135deg,#C2185B,#8E1454);color:#FFF4DE;text-decoration:none;letter-spacing:.2em;font-size:28px;text-transform:uppercase;border:2px solid var(--g);box-shadow:0 0 0 6px #F4B40022,0 12px 26px rgba(142,20,84,.25)}
+.btn{position:relative;overflow:hidden;display:inline-block;margin-top:14px;padding:18px 48px;font-family:'Jost',sans-serif;font-weight:500;background:linear-gradient(135deg,#C2185B,#8E1454);color:#FFF4DE;text-decoration:none;letter-spacing:.2em;font-size:28px;text-transform:uppercase;border:2px solid var(--g);box-shadow:0 0 0 6px #F4B40022,0 12px 26px rgba(142,20,84,.25)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,244,210,.36) 50%,transparent 65%);transform:translateX(-120%);animation:sheen 3.8s ease-in-out 1.5s infinite}
 .glow{position:absolute;left:0;right:0;bottom:0;height:520px;background:radial-gradient(ellipse at 50% 100%,#ffd97a88,transparent 70%);opacity:0;pointer-events:none}
 .slide.on.s5 .glow{animation:gl 4s ease-in-out 5s infinite alternate}
 @keyframes gl{from{opacity:.2}to{opacity:1}}
@@ -127,12 +154,15 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 #fx.go{animation:fx 1.2s}
 @keyframes fx{to{transform:translateX(120%)}}
 #fl{position:absolute;inset:0;pointer-events:none;z-index:60;overflow:hidden}
-.p{position:absolute;top:-90px;animation:fall linear infinite}
+.p{position:absolute;top:-90px;animation:fall linear infinite;will-change:transform,opacity}
+.p.far{filter:blur(1.5px);opacity:.72}
 .p svg{display:block;filter:drop-shadow(0 4px 4px #0004);animation:tum 4s ease-in-out infinite}
 @keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}50%{transform:translate(var(--s),980px) rotate(200deg)}100%{transform:translate(calc(var(--s)*-1),2030px) rotate(420deg);opacity:.95}}
 @keyframes tum{50%{transform:rotate3d(1,.4,0,70deg) scale(.9)}}
-.dust{position:absolute;bottom:-20px;width:8px;height:8px;border-radius:50%;background:#FFE08A;box-shadow:0 0 14px 4px #F4B400aa;animation:rise linear infinite;opacity:0}
+.dust{position:absolute;bottom:-20px;width:8px;height:8px;border-radius:50%;background:#FFE08A;box-shadow:0 0 14px 4px #F4B400aa;animation:rise linear infinite;opacity:0;will-change:transform,opacity}
 @keyframes rise{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(var(--s),-1900px);opacity:0}}
+.twk{position:absolute;pointer-events:none;animation:twinkle 3.8s ease-in-out infinite;opacity:0}
+@keyframes twinkle{0%,100%{transform:scale(.4) rotate(0deg);opacity:0}50%{transform:scale(1.15) rotate(22deg);opacity:.92}}
 
 #end{position:absolute;inset:0;z-index:70;background:radial-gradient(circle,#4A174F,#170B2E);opacity:0;visibility:hidden;transition:opacity 2s,visibility 2s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;color:var(--gl);padding:0 60px}
 #end.on{opacity:1;visibility:visible}
@@ -148,7 +178,8 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 /* Intro Envelope */
 #intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 38%,#6a1727,#170B2E 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;transition:opacity 1.2s;overflow:hidden}
 #intro.gone{opacity:0;pointer-events:none}
-#gar{position:absolute;top:0;left:0;width:100%;height:auto;z-index:2}
+#gar{position:absolute;top:0;left:0;width:100%;height:auto;z-index:2;transform-origin:50% 0;animation:sw 5.5s ease-in-out infinite}
+#intro-fx{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
 #intro h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(2.6rem,10vw,3.5rem);color:var(--gl);text-shadow:0 2px 12px #0008;margin-top:70px;z-index:2}
 #intro p{color:#f0dcc0;letter-spacing:.2em;font-size:.72rem;text-transform:uppercase;animation:pl 2s infinite;text-align:center;padding:0 20px;z-index:2}
 .env{position:relative;width:min(84vw,360px);aspect-ratio:1.45;perspective:1100px;cursor:pointer;animation:fo 3s ease-in-out infinite;transition:transform 1.4s,opacity 1.2s;margin-top:34px;z-index:2}
@@ -164,16 +195,17 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 .fr{left:0;top:0;width:100%;height:100%;z-index:3;filter:drop-shadow(0 -2px 3px #0005)}
 .fpw{left:0;right:0;top:0;height:62%;z-index:5;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.1,.3,1),z-index 0s .4s;filter:drop-shadow(0 4px 5px #0006)}
 .fpw svg{display:block;width:100%;height:100%}
-.sl{left:50%;top:62%;width:66px;height:66px;margin:-33px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE08A,#D99400 70%,#8f6a20);border:2px solid #f1d58a;z-index:6;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px #000a,inset 0 0 0 5px #B66A0055;transition:opacity .4s,transform .4s;font:400 26px 'Pinyon Script',cursive;color:#4A174F;letter-spacing:.04em}
+.sl{left:50%;top:62%;width:66px;height:66px;margin:-33px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE08A,#D99400 70%,#8f6a20);border:2px solid #f1d58a;z-index:6;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px #000a,inset 0 0 0 5px #B66A0055;transition:opacity .4s,transform .4s;font:400 26px 'Pinyon Script',cursive;color:#4A174F;letter-spacing:.04em;animation:sealPulse 2.8s ease-in-out infinite}
+@keyframes sealPulse{50%{box-shadow:0 4px 20px #FFD16688,0 0 0 6px rgba(255,209,102,.22),inset 0 0 0 5px #B66A0055}}
 .env.open .fpw{transform:rotateX(180deg);z-index:1}
-.env.open .sl{opacity:0;transform:scale(1.8)}
+.env.open .sl{opacity:0;transform:scale(1.8);animation:none}
 .env.open .cd2{transform:translateY(-62%)}
 .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#FFD166;box-shadow:0 0 8px #FFD166;animation:bst 1.2s forwards;z-index:9}
 @keyframes bst{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
 
 @media(prefers-reduced-motion:reduce){
-  .p,.dust,#tor,.env,.gan,.pin,.halo{animation:none!important}
-  .slide.on .bg,.slide.on .frm img,.slide.on .frm::after{animation:none!important}
+  .p,.dust,.twk,#tor,#gar,.env,.gan,.pin,.pin-ring,.halo,.rays,.mandala,.aura,.fw,.float-wrap,.sl{animation:none!important}
+  .slide.on .bg,.slide.on .frm,.slide.on .frm img,.slide.on .frm::after,.btn::after{animation:none!important}
 }
 </style>
 </head>
@@ -195,6 +227,7 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 </defs></svg>
 
 <div id="intro">
+  <div id="intro-fx"></div>
   <svg id="gar" viewBox="0 0 400 130"></svg>
   <h2>You&rsquo;re Invited</h2>
   <div class="env" id="env">
@@ -225,6 +258,7 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 <section class="slide s1">
   <div class="bg b1"></div>
   <div class="ov" style="background:linear-gradient(#FFF4DEc4 0,#FFF4DE99 30%,#FFF4DE33 48%,transparent 62%)"></div>
+  <div class="rays"></div>
   <div class="halo"></div>
   <div class="col" style="top:195px">
     <div class="rv hi" style="--d:.2;font-size:56px;color:var(--m);font-weight:400">॥ श्री गणेशाय नमः ॥</div>
@@ -242,13 +276,14 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 <section class="slide s2">
   <div class="ov"></div>
   <div class="aura"></div>
+  <svg class="mandala" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="#FFD166" stroke-width="1" stroke-dasharray="4 6"/><circle cx="100" cy="100" r="76" fill="none" stroke="#FFD166" stroke-width="1.5" stroke-dasharray="12 5"/><circle cx="100" cy="100" r="60" fill="none" stroke="#F4B400" stroke-width="1"/><path d="M100 6v188M6 100h188M33 33l134 134M167 33L33 167" stroke="#FFD166" stroke-width=".6" stroke-opacity=".5"/></svg>
   <div class="col t" style="top:195px">
     <div class="rv sf" id="groom-family" style="--d:0;font-size:38px;font-weight:600;color:var(--gl)">Singh Family</div>
     <div class="rv sf it" style="--d:.45;font-size:44px;line-height:1.28;margin-top:8px">cordially invites you to celebrate the wedding<br>of their beloved daughter</div>
     <div class="rv cal gold" id="bride-name" style="--d:1.1;font-size:132px;margin-top:4px;white-space:nowrap">Bride Name</div>
     <div class="rv sf" id="bride-parents" style="--d:1.6;font-size:28px;line-height:1.3;color:var(--gl);font-weight:500;margin-top:-6px"></div>
   </div>
-  <div class="col" id="couple-photo-wrap" style="top:680px">
+  <div class="col float-wrap" id="couple-photo-wrap" style="top:680px">
     <div class="rv frm" style="--d:2;width:480px;height:640px">
       <img id="couple-photo" alt="Wedding couple animated portrait" style="object-position:50% 18%" src="">
     </div>
@@ -270,7 +305,7 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
   <div class="col" id="schedule-container" style="top:248px;gap:0">
     <div id="schedule-list"></div>
   </div>
-  <div class="col" id="haldi-photo-wrap" style="bottom:68px">
+  <div class="col float-wrap" id="haldi-photo-wrap" style="bottom:68px">
     <div class="rv frm" style="--d:5.8;width:345px;height:460px">
       <img id="haldi-photo" alt="Haldi and Mehendi animated couple portrait" style="object-position:50% 15%" src="">
     </div>
@@ -282,13 +317,14 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
 <section class="slide s4v">
   <div class="ov"></div>
   <div class="halo2"></div>
+  <div class="fw f1"></div><div class="fw f2"></div><div class="fw f3"></div><div class="fw f4"></div>
   <div class="col" style="top:205px">
     <div class="rv cz" style="--d:0;font-size:26px;color:var(--gl);letter-spacing:.28em">Two Hearts &middot; One Forever</div>
     <div class="rv cal gold" style="--d:.4;font-size:112px;margin-top:6px">Sacred Varmala</div>
     <div class="rv orn" style="--d:.8;margin-top:4px"><i></i><svg><use href="#fl4"/></svg><i></i></div>
     <div class="rv sf it" style="--d:1.1;font-size:44px;color:#F8E1BA;line-height:1.3;margin-top:10px">Amidst showers of rose petals, laughter &amp; blessings</div>
   </div>
-  <div class="col" id="procession-photo-wrap" style="top:610px">
+  <div class="col float-wrap" id="procession-photo-wrap" style="top:610px">
     <div class="rv frm wide" style="--d:1.5;width:920px;height:518px">
       <img id="procession-photo" alt="Varmala animated couple scene" style="object-position:50% 35%" src="">
     </div>
@@ -314,7 +350,7 @@ html,body{height:100%;background:#170B2E;overflow:hidden;font-family:'Jost',syst
     <div class="rv dh" style="--d:.35;margin-top:4px;font-size:38px">Venue</div>
     <div class="rv ln" style="--d:.55;margin:10px 0 12px"></div>
     <div class="rv sf gold" id="venue-name" style="--d:.85;font-size:62px;font-weight:700;line-height:1.15;background-image:linear-gradient(100deg,#A85D00 30%,#FFD166 50%,#A85D00 70%)">Venue Name</div>
-    <div class="rv" style="--d:1.4;margin-top:6px"><svg class="pin" viewBox="0 0 70 92"><path d="M35 2C17 2 3 16 3 34c0 24 32 56 32 56s32-32 32-56C67 16 53 2 35 2Z" fill="#C2185B" stroke="#F4B400" stroke-width="3"/><circle cx="35" cy="34" r="12" fill="#FFD166"/></svg></div>
+    <div class="rv" style="--d:1.4;margin-top:6px"><span class="pin-wrap"><span class="pin-ring"></span><svg class="pin" viewBox="0 0 70 92"><path d="M35 2C17 2 3 16 3 34c0 24 32 56 32 56s32-32 32-56C67 16 53 2 35 2Z" fill="#C2185B" stroke="#F4B400" stroke-width="3"/><circle cx="35" cy="34" r="12" fill="#FFD166"/></svg></span></div>
     <div class="rv sf" id="venue-address" style="--d:1.7;font-size:28px;letter-spacing:.03em;color:#26364D;line-height:1.34;margin-top:4px">Full venue address</div>
     <a class="rv btn" id="venue-directions" style="--d:2.0" href="#" target="_blank" rel="noopener">Get Directions</a>
     <div class="rv hi" style="--d:2.6;font-size:34px;margin-top:16px;line-height:1.68">सर्वमंगल मांगल्ये, शिवे सर्वार्थ साधिके।<br>शरण्यें त्र्यम्बके गौरी, नारायणी नमोऽस्तुते॥</div>
@@ -370,19 +406,37 @@ function gar(el, W, sag, sz, len) {
 gar($('#gar'), 400, 56, 30, 26);
 gar($('#tor'), 400, 12, 24, 14);
 
-const F = $('#fl'), ty = ['mg', 'rp', 'jm', 'rp', 'mg', 'rp'];
-for (let k = 0; k < 20; k++) {
-  const d = document.createElement('div'), z = 50 + Math.random() * 44;
-  d.className = 'p';
-  d.style.cssText = 'left:' + Math.random() * 100 + '%;animation-duration:' + (10 + Math.random() * 8) + 's;animation-delay:' + Math.random() * 12 + 's;--s:' + (50 + Math.random() * 130) + 'px';
+const F = $('#fl'), IF = $('#intro-fx'), ty = ['mg', 'rp', 'jm', 'rp', 'mg', 'rp'];
+for (let k = 0; k < 24; k++) {
+  const d = document.createElement('div'), z = 44 + Math.random() * 48;
+  d.className = 'p' + (k % 3 === 0 ? ' far' : '');
+  d.style.cssText = 'left:' + Math.random() * 100 + '%;animation-duration:' + (k % 3 === 0 ? 14 + Math.random() * 7 : 9 + Math.random() * 7) + 's;animation-delay:' + Math.random() * 12 + 's;--s:' + (50 + Math.random() * 130) + 'px';
   d.innerHTML = '<svg width="' + z + '" height="' + z + '" style="animation-delay:' + Math.random() * 3 + 's"><use href="#' + ty[k % 6] + '"/></svg>';
   F.appendChild(d);
 }
-for (let k = 0; k < 34; k++) {
+for (let k = 0; k < 38; k++) {
   const d = document.createElement('i');
   d.className = 'dust';
   d.style.cssText = 'left:' + Math.random() * 100 + '%;animation-duration:' + (8 + Math.random() * 9) + 's;animation-delay:' + Math.random() * 10 + 's;--s:' + (-80 + Math.random() * 160) + 'px;transform-origin:center;width:' + (5 + Math.random() * 8) + 'px;height:' + (5 + Math.random() * 8) + 'px';
   F.appendChild(d);
+}
+for (let k = 0; k < 16; k++) {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const sz = 16 + Math.random() * 18;
+  s.setAttribute('class', 'twk');
+  s.setAttribute('width', sz);
+  s.setAttribute('height', sz);
+  s.style.cssText = 'left:' + (6 + Math.random() * 88) + '%;top:' + (10 + Math.random() * 80) + '%;animation-delay:' + (Math.random() * 4).toFixed(2) + 's;animation-duration:' + (2.8 + Math.random() * 2.4).toFixed(2) + 's';
+  s.innerHTML = '<use href="#spk"/>';
+  F.appendChild(s);
+}
+if (IF) {
+  for (let k = 0; k < 22; k++) {
+    const d = document.createElement('i');
+    d.className = 'dust';
+    d.style.cssText = 'left:' + Math.random() * 100 + '%;animation-duration:' + (6 + Math.random() * 7) + 's;animation-delay:' + Math.random() * 6 + 's;--s:' + (-60 + Math.random() * 120) + 'px;width:' + (4 + Math.random() * 6) + 'px;height:' + (4 + Math.random() * 6) + 'px';
+    IF.appendChild(d);
+  }
 }
 
 const slides = [...document.querySelectorAll('.slide')];
@@ -486,11 +540,11 @@ $('#env').onclick = () => {
   if (e.classList.contains('open')) return;
   e.classList.add('open');
   $('#hint').style.display = 'none';
-  for (let k = 0; k < 22; k++) {
+  for (let k = 0; k < 30; k++) {
     const s = document.createElement('i');
     s.className = 'sp';
-    const a = k / 22 * 6.28, r = 65 + Math.random() * 95;
-    s.style.cssText = 'left:50%;top:62%;--x:' + Math.cos(a) * r + 'px;--y:' + Math.sin(a) * r + 'px';
+    const a = k / 30 * 6.28 + Math.random() * .2, r = 65 + Math.random() * 120;
+    s.style.cssText = 'left:50%;top:62%;--x:' + Math.cos(a) * r + 'px;--y:' + Math.sin(a) * r + 'px;animation-delay:' + (Math.random() * .15).toFixed(2) + 's';
     e.appendChild(s);
   }
   try {
@@ -542,7 +596,16 @@ function updateCountdown() {
   put('cd-d', String(d).padStart(2, '0'));
   put('cd-h', String(h).padStart(2, '0'));
   put('cd-m', String(m).padStart(2, '0'));
-  put('cd-s', String(s).padStart(2, '0'));
+  const secEl = document.getElementById('cd-s');
+  if (secEl) {
+    const nextSec = String(s).padStart(2, '0');
+    if (secEl.textContent !== nextSec) {
+      secEl.textContent = nextSec;
+      secEl.classList.remove('tick');
+      void secEl.offsetWidth;
+      secEl.classList.add('tick');
+    }
+  }
 }
 setInterval(updateCountdown, 1000);
 
